@@ -1,1 +1,29 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GridBand | Judge walkthrough</title><style>body{max-width:1100px;margin:auto;padding:4vw;background:#102e29;color:#f8f7ed;font:18px/1.5 system-ui}video{width:100%;background:#09231e}a{color:#a2e4aa}h1{letter-spacing:-.04em}</style><p>GRIDBAND　/　BUILD A SUBNET</p><h1>Forecast before the truth.</h1><video controls playsinline preload="metadata" src="gridband.mp4"><track kind="captions" src="captions.vtt" srclang="en" label="English"></video><p><a href="../demo/">Try the interactive replay</a> · <a href="https://github.com/changer-changer/gridband/blob/main/network/local-round.jsonl">Inspect the signed receipts</a> · <a href="https://github.com/changer-changer/gridband/tree/main/evaluation">Reproduce the evaluation</a></p>
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b26">
+<title>GridBand — Forecast before the truth</title>
+<style>
+:root{color-scheme:dark;--ink:#102b26;--paper:#f5f3e8;--muted:#a4b8ad;--lime:#c9f27b;--line:#31534a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 82% 0%,#20453a 0,transparent 42%),var(--ink);color:var(--paper);font:16px/1.6 "Avenir Next",Avenir,sans-serif}
+main{width:min(1080px,calc(100% - 48px));margin:0 auto;padding:56px 0 80px}.brand{font-size:12px;font-weight:800;letter-spacing:.2em;color:var(--lime)}h1{font-size:clamp(42px,7vw,82px);line-height:.96;letter-spacing:-.065em;max-width:850px;margin:36px 0 18px}h1 em{font-style:normal;color:var(--lime)}.dek{max-width:620px;color:var(--muted);font-size:18px;margin:0 0 38px}
+.player{padding:10px;border:1px solid #466258;border-radius:18px;background:#0a211c;box-shadow:0 28px 90px #061a1640}video{display:block;width:100%;border-radius:10px;background:#0a211c}section{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:36px 0 30px}.stat{border-top:1px solid var(--line);padding-top:14px}.stat strong{display:block;font-size:30px;letter-spacing:-.04em;color:var(--lime)}.stat span{font-size:13px;color:var(--muted)}.links{display:flex;flex-wrap:wrap;gap:12px}a{color:var(--lime);text-decoration:none;border:1px solid #466258;border-radius:999px;padding:11px 16px;font-size:13px;transition:.2s}a:hover{background:#244c3e;border-color:var(--lime);transform:translateY(-2px)}.note{font-size:12px;color:var(--muted);margin-top:28px;max-width:760px}@media(max-width:600px){main{width:calc(100% - 32px);padding-top:32px}section{grid-template-columns:1fr;gap:16px}.dek{font-size:16px}}
+</style>
+<main>
+<div class="brand">GRIDBAND　/　BUILD A SUBNET</div>
+<h1>Forecast before<br><em>the truth.</em></h1>
+<p class="dek">A short evidence walkthrough: a real hourly replay, a locally signed settlement, and a proposed pilot. The chart is explanatory graphics—not a screen recording.</p>
+<div class="player"><video controls playsinline preload="metadata" poster="../evidence/march-01-replay.png"><source src="gridband.mp4" type="video/mp4"><track kind="captions" src="captions.vtt" srclang="en" label="English" default></video></div>
+<section aria-label="Coverage summary">
+<div class="stat"><strong>13 / 24 · 54.17%</strong><span>March 1 only · hourly outcomes inside the nominal 80% interval</span></div>
+<div class="stat"><strong>471 / 744 · 63.31%</strong><span>Full March 2017 holdout · distinct denominator, same nominal interval</span></div>
+</section>
+<nav class="links" aria-label="Evidence links">
+<a href="../demo/">Try the interactive replay ↗</a>
+<a href="https://github.com/changer-changer/gridband/blob/main/network/local-round.jsonl">Inspect signed fixture ↗</a>
+<a href="https://github.com/changer-changer/gridband/tree/main/evaluation">Reproduce evaluation ↗</a>
+</nav>
+<p class="note">Historical data from one industrial site in Konstanz, Germany; not a live forecast or dispatch recommendation. The local signed receipt demonstrates a reproducible fixture, not a token transfer. Proposed pilot is conditional on beating the buyer’s own baseline.</p>
+</main>
+</html>

@@ -1,19 +1,16 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:10.144
-An energy buyer must choose tomorrow’s reserve before seeing tomorrow’s demand. GridBand asks forecasters for a range, not just a number. Here is what the buyer would have seen at midnight.
+00:00:00.000 --> 00:00:15.917
+One site. One day. Forecast first; reveal measured demand hour by hour.
 
-00:00:10.144 --> 00:00:21.727
-Now reveal the warehouse meter. On March first, the nominal eighty percent interval covered only fifty four percent of hours. A narrow forecast is not useful if real demand repeatedly falls outside it.
+00:00:15.917 --> 00:00:37.686
+Hour by hour: measured load appears; orange rings mark misses. March 1: 13/24 inside (54.17%).
 
-00:00:21.727 --> 00:00:33.358
-Could a miner simply wait and copy the answer? In this recorded local round, the miner first committed a digest, then revealed its forecast. The validator signed a receipt binding the request hash and round.
+00:00:37.686 --> 00:00:54.477
+March 1: 13/24 (54.17%). Full March: 471/744 (63.31%). Nominal target: 80%.
 
-00:00:33.358 --> 00:00:42.710
-On the fixed test input, the miner beat persistence. The verifier reproduced the score and the reward. This is a signed local settlement, not a token transfer.
+00:00:54.477 --> 00:01:09.977
+A local signed receipt binds the request and round; settlement is reproducible offline.
 
-00:00:42.710 --> 00:00:56.294
-Does rewarding past skill improve the feed? Across ten measurable sites, weighting beat an equal average at seven, tied at one, and lost at two. Only four site intervals excluded zero; one had suspiciously repeated readings.
-
-00:00:56.294 --> 00:01:10.989
-Our proposed first customer is an energy aggregator comparing forecast vendors. Start with an open score history. Pilot a paid day ahead feed only if it improves reserve decisions against the customer’s own baseline. Try the replay and inspect every receipt.
+00:01:09.977 --> 00:01:26.227
+Proposed pilot: start with open scores; sell only if forecasts beat the buyer baseline.
