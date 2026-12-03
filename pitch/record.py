@@ -92,6 +92,8 @@ def save_scene(name,duration,caption,narration,draw):
             '-c:v','libx264','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-shortest','-movflags','+faststart',str(clip))
         length=float(sp.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',str(clip)]))
         target=OUT/f'{name}.mp4';run('cp',str(clip),str(target));clips.append(target)
+    if name == 'scene-02':
+        caption = 'Measured load appears one hour at a time. Orange rings mark hours outside the forecast range.'
     cues.append(f'{stamp(offset)} --> {stamp(offset+length)}\n{caption}\n');offset+=length
 
 def static_scene(image):

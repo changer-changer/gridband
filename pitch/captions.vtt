@@ -4,7 +4,7 @@ WEBVTT
 One site. One day. Forecast first; reveal measured demand hour by hour.
 
 00:00:15.917 --> 00:00:37.686
-Hour by hour: measured load appears; orange rings mark misses. March 1: 13/24 inside (54.17%).
+Measured load appears one hour at a time. Orange rings mark hours outside the forecast range.
 
 00:00:37.686 --> 00:00:54.477
 March 1: 13/24 (54.17%). Full March: 471/744 (63.31%). Nominal target: 80%.
