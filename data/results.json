@@ -1,0 +1,22 @@
+{
+  "persistence": {
+    "scored_hours": 744,
+    "pinball_kwh": {
+      "0.1": 1.592579,
+      "0.5": 3.278301,
+      "0.9": 1.511092
+    },
+    "mean_pinball_kwh": 2.127324,
+    "coverage_q10_q90": 0.693548
+  },
+  "weekly_seasonal": {
+    "scored_hours": 744,
+    "pinball_kwh": {
+      "0.1": 0.92638,
+      "0.5": 2.12406,
+      "0.9": 1.221946
+    },
+    "mean_pinball_kwh": 1.424128,
+    "coverage_q10_q90": 0.633065
+  }
+}

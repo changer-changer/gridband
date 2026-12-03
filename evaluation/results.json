@@ -1,0 +1,627 @@
+{
+  "DE_KN_industrial1_grid_import": {
+    "target_hours": 1464,
+    "observed_hours": 627,
+    "forecast_hours": {
+      "weekly": 696,
+      "central": 1264,
+      "uniform": 1024,
+      "weighted": 1024
+    },
+    "paired_hours": 269,
+    "paired_days": 37,
+    "paired_fraction": 0.183743,
+    "paired_metrics": {
+      "weekly": {
+        "pinball_kwh": 0.0,
+        "coverage80": 1,
+        "width_kwh": 1.1e-05
+      },
+      "central": {
+        "pinball_kwh": 2e-06,
+        "coverage80": 1,
+        "width_kwh": 5e-05
+      },
+      "uniform": {
+        "pinball_kwh": 0.513407,
+        "coverage80": 1,
+        "width_kwh": 7.305647
+      },
+      "weighted": {
+        "pinball_kwh": 0.316846,
+        "coverage80": 0.962825,
+        "width_kwh": 4.592842
+      }
+    },
+    "weighted_minus_comparator": {
+      "weekly": {
+        "delta_kwh": 0.316845,
+        "ci95_kwh": [
+          0.047569,
+          0.572782
+        ],
+        "valid_replicates": 2000
+      },
+      "central": {
+        "delta_kwh": 0.316844,
+        "ci95_kwh": [
+          0.047567,
+          0.57278
+        ],
+        "valid_replicates": 2000
+      },
+      "uniform": {
+        "delta_kwh": -0.196561,
+        "ci95_kwh": [
+          -0.460139,
+          -0.006259
+        ],
+        "valid_replicates": 2000
+      }
+    }
+  },
+  "DE_KN_industrial2_grid_import": {
+    "target_hours": 1464,
+    "observed_hours": 1464,
+    "forecast_hours": {
+      "weekly": 1464,
+      "central": 1464,
+      "uniform": 1464,
+      "weighted": 1464
+    },
+    "paired_hours": 1464,
+    "paired_days": 61,
+    "paired_fraction": 1.0,
+    "paired_metrics": {
+      "weekly": {
+        "pinball_kwh": 0.20944,
+        "coverage80": 0.78347,
+        "width_kwh": 1.69346
+      },
+      "central": {
+        "pinball_kwh": 0.202115,
+        "coverage80": 0.799863,
+        "width_kwh": 1.681024
+      },
+      "uniform": {
+        "pinball_kwh": 0.163479,
+        "coverage80": 0.775956,
+        "width_kwh": 1.628752
+      },
+      "weighted": {
+        "pinball_kwh": 0.162533,
+        "coverage80": 0.776639,
+        "width_kwh": 1.623655
+      }
+    },
+    "weighted_minus_comparator": {
+      "weekly": {
+        "delta_kwh": -0.046907,
+        "ci95_kwh": [
+          -0.073532,
+          -0.02387
+        ],
+        "valid_replicates": 2000
+      },
+      "central": {
+        "delta_kwh": -0.039582,
+        "ci95_kwh": [
+          -0.0649,
+          -0.017896
+        ],
+        "valid_replicates": 2000
+      },
+      "uniform": {
+        "delta_kwh": -0.000946,
+        "ci95_kwh": [
+          -0.002154,
+          0.000131
+        ],
+        "valid_replicates": 2000
+      }
+    }
+  },
+  "DE_KN_industrial3_grid_import": {
+    "target_hours": 1464,
+    "observed_hours": 1464,
+    "forecast_hours": {
+      "weekly": 1464,
+      "central": 1464,
+      "uniform": 1464,
+      "weighted": 1464
+    },
+    "paired_hours": 1464,
+    "paired_days": 61,
+    "paired_fraction": 1.0,
+    "paired_metrics": {
+      "weekly": {
+        "pinball_kwh": 6.189994,
+        "coverage80": 0.729508,
+        "width_kwh": 55.273998
+      },
+      "central": {
+        "pinball_kwh": 6.372826,
+        "coverage80": 0.719262,
+        "width_kwh": 53.94339
+      },
+      "uniform": {
+        "pinball_kwh": 5.006123,
+        "coverage80": 0.797814,
+        "width_kwh": 56.266678
+      },
+      "weighted": {
+        "pinball_kwh": 5.006139,
+        "coverage80": 0.795082,
+        "width_kwh": 55.918126
+      }
+    },
+    "weighted_minus_comparator": {
+      "weekly": {
+        "delta_kwh": -1.183855,
+        "ci95_kwh": [
+          -1.56319,
+          -0.772081
+        ],
+        "valid_replicates": 2000
+      },
+      "central": {
+        "delta_kwh": -1.366687,
+        "ci95_kwh": [
+          -1.963893,
+          -0.773276
+        ],
+        "valid_replicates": 2000
+      },
+      "uniform": {
+        "delta_kwh": 1.6e-05,
+        "ci95_kwh": [
+          -0.022701,
+          0.024798
+        ],
+        "valid_replicates": 2000
+      }
+    }
+  },
+  "DE_KN_public1_grid_import": {
+    "target_hours": 1464,
+    "observed_hours": 767,
+    "forecast_hours": {
+      "weekly": 185,
+      "central": 120,
+      "uniform": 353,
+      "weighted": 353
+    },
+    "paired_hours": 39,
+    "paired_days": 6,
+    "paired_fraction": 0.026639,
+    "paired_metrics": {
+      "weekly": {
+        "pinball_kwh": 0.158726,
+        "coverage80": 0.692308,
+        "width_kwh": 1.337667
+      },
+      "central": {
+        "pinball_kwh": 0.173535,
+        "coverage80": 0.74359,
+        "width_kwh": 1.967474
+      },
+      "uniform": {
+        "pinball_kwh": 0.140587,
+        "coverage80": 0.846154,
+        "width_kwh": 1.840608
+      },
+      "weighted": {
+        "pinball_kwh": 0.140587,
+        "coverage80": 0.846154,
+        "width_kwh": 1.840608
+      }
+    },
+    "weighted_minus_comparator": {
+      "weekly": {
+        "delta_kwh": -0.018138,
+        "ci95_kwh": [
+          -0.048762,
+          0.045948
+        ],
+        "valid_replicates": 1772
+      },
+      "central": {
+        "delta_kwh": -0.032948,
+        "ci95_kwh": [
+          -0.091367,
+          0.009761
+        ],
+        "valid_replicates": 1772
+      },
+      "uniform": {
+        "delta_kwh": 0.0,
+        "ci95_kwh": [
+          0.0,
+          0.0
+        ],
+        "valid_replicates": 1772
+      }
+    }
+  },
+  "DE_KN_public2_grid_import": {
+    "target_hours": 1464,
+    "observed_hours": 0,
+    "forecast_hours": {
+      "weekly": 0,
+      "central": 0,
+      "uniform": 0,
+      "weighted": 0
+    },
+    "paired_hours": 0,
+    "paired_days": 0,
+    "paired_fraction": 0.0,
+    "paired_metrics": null,
+    "weighted_minus_comparator": null
+  },
+  "DE_KN_residential1_grid_import": {
+    "target_hours": 1464,
+    "observed_hours": 1464,
+    "forecast_hours": {
+      "weekly": 1464,
+      "central": 1464,
+      "uniform": 1464,
+      "weighted": 1464
+    },
+    "paired_hours": 1464,
+    "paired_days": 61,
+    "paired_fraction": 1.0,
+    "paired_metrics": {
+      "weekly": {
+        "pinball_kwh": 0.098045,
+        "coverage80": 0.789617,
+        "width_kwh": 0.760118
+      },
+      "central": {
+        "pinball_kwh": 0.072387,
+        "coverage80": 0.820355,
+        "width_kwh": 0.652392
+      },
+      "uniform": {
+        "pinball_kwh": 0.073279,
+        "coverage80": 0.845628,
+        "width_kwh": 0.678013
+      },
+      "weighted": {
+        "pinball_kwh": 0.071078,
+        "coverage80": 0.848361,
+        "width_kwh": 0.663095
+      }
+    },
+    "weighted_minus_comparator": {
+      "weekly": {
+        "delta_kwh": -0.026967,
+        "ci95_kwh": [
+          -0.036762,
+          -0.017914
+        ],
+        "valid_replicates": 2000
+      },
+      "central": {
+        "delta_kwh": -0.001309,
+        "ci95_kwh": [
+          -0.003272,
+          0.000701
+        ],
+        "valid_replicates": 2000
+      },
+      "uniform": {
+        "delta_kwh": -0.002201,
+        "ci95_kwh": [
+          -0.002641,
+          -0.001772
+        ],
+        "valid_replicates": 2000
+      }
+    }
+  },
+  "DE_KN_residential2_grid_import": {
+    "target_hours": 1464,
+    "observed_hours": 1432,
+    "forecast_hours": {
+      "weekly": 1432,
+      "central": 1464,
+      "uniform": 1464,
+      "weighted": 1464
+    },
+    "paired_hours": 1400,
+    "paired_days": 61,
+    "paired_fraction": 0.956284,
+    "paired_metrics": {
+      "weekly": {
+        "pinball_kwh": 0.068476,
+        "coverage80": 0.787857,
+        "width_kwh": 0.554983
+      },
+      "central": {
+        "pinball_kwh": 0.05691,
+        "coverage80": 0.787857,
+        "width_kwh": 0.519174
+      },
+      "uniform": {
+        "pinball_kwh": 0.052619,
+        "coverage80": 0.818571,
+        "width_kwh": 0.523932
+      },
+      "weighted": {
+        "pinball_kwh": 0.05186,
+        "coverage80": 0.820714,
+        "width_kwh": 0.519243
+      }
+    },
+    "weighted_minus_comparator": {
+      "weekly": {
+        "delta_kwh": -0.016616,
+        "ci95_kwh": [
+          -0.020267,
+          -0.012852
+        ],
+        "valid_replicates": 2000
+      },
+      "central": {
+        "delta_kwh": -0.00505,
+        "ci95_kwh": [
+          -0.006526,
+          -0.003607
+        ],
+        "valid_replicates": 2000
+      },
+      "uniform": {
+        "delta_kwh": -0.000759,
+        "ci95_kwh": [
+          -0.00096,
+          -0.000552
+        ],
+        "valid_replicates": 2000
+      }
+    }
+  },
+  "DE_KN_residential3_grid_import": {
+    "target_hours": 1464,
+    "observed_hours": 1335,
+    "forecast_hours": {
+      "weekly": 1335,
+      "central": 1464,
+      "uniform": 1464,
+      "weighted": 1464
+    },
+    "paired_hours": 1206,
+    "paired_days": 53,
+    "paired_fraction": 0.82377,
+    "paired_metrics": {
+      "weekly": {
+        "pinball_kwh": 0.0844,
+        "coverage80": 0.820066,
+        "width_kwh": 0.691155
+      },
+      "central": {
+        "pinball_kwh": 0.070734,
+        "coverage80": 0.811774,
+        "width_kwh": 0.623844
+      },
+      "uniform": {
+        "pinball_kwh": 0.070533,
+        "coverage80": 0.770315,
+        "width_kwh": 0.668123
+      },
+      "weighted": {
+        "pinball_kwh": 0.070352,
+        "coverage80": 0.771973,
+        "width_kwh": 0.666579
+      }
+    },
+    "weighted_minus_comparator": {
+      "weekly": {
+        "delta_kwh": -0.014048,
+        "ci95_kwh": [
+          -0.020989,
+          -0.007825
+        ],
+        "valid_replicates": 2000
+      },
+      "central": {
+        "delta_kwh": -0.000382,
+        "ci95_kwh": [
+          -0.005783,
+          0.005398
+        ],
+        "valid_replicates": 2000
+      },
+      "uniform": {
+        "delta_kwh": -0.000181,
+        "ci95_kwh": [
+          -0.000791,
+          0.000418
+        ],
+        "valid_replicates": 2000
+      }
+    }
+  },
+  "DE_KN_residential4_grid_import": {
+    "target_hours": 1464,
+    "observed_hours": 968,
+    "forecast_hours": {
+      "weekly": 985,
+      "central": 1317,
+      "uniform": 1325,
+      "weighted": 1325
+    },
+    "paired_hours": 629,
+    "paired_days": 61,
+    "paired_fraction": 0.429645,
+    "paired_metrics": {
+      "weekly": {
+        "pinball_kwh": 0.040446,
+        "coverage80": 0.898251,
+        "width_kwh": 0.399501
+      },
+      "central": {
+        "pinball_kwh": 0.032988,
+        "coverage80": 0.937997,
+        "width_kwh": 0.404796
+      },
+      "uniform": {
+        "pinball_kwh": 0.031802,
+        "coverage80": 0.869634,
+        "width_kwh": 0.36706
+      },
+      "weighted": {
+        "pinball_kwh": 0.031548,
+        "coverage80": 0.864865,
+        "width_kwh": 0.36464
+      }
+    },
+    "weighted_minus_comparator": {
+      "weekly": {
+        "delta_kwh": -0.008898,
+        "ci95_kwh": [
+          -0.014892,
+          -0.003825
+        ],
+        "valid_replicates": 2000
+      },
+      "central": {
+        "delta_kwh": -0.001441,
+        "ci95_kwh": [
+          -0.005362,
+          0.002544
+        ],
+        "valid_replicates": 2000
+      },
+      "uniform": {
+        "delta_kwh": -0.000254,
+        "ci95_kwh": [
+          -0.000593,
+          2.7e-05
+        ],
+        "valid_replicates": 2000
+      }
+    }
+  },
+  "DE_KN_residential5_grid_import": {
+    "target_hours": 1464,
+    "observed_hours": 1395,
+    "forecast_hours": {
+      "weekly": 1308,
+      "central": 1366,
+      "uniform": 1464,
+      "weighted": 1464
+    },
+    "paired_hours": 1190,
+    "paired_days": 56,
+    "paired_fraction": 0.812842,
+    "paired_metrics": {
+      "weekly": {
+        "pinball_kwh": 0.058296,
+        "coverage80": 0.827731,
+        "width_kwh": 0.488478
+      },
+      "central": {
+        "pinball_kwh": 0.049939,
+        "coverage80": 0.835294,
+        "width_kwh": 0.468437
+      },
+      "uniform": {
+        "pinball_kwh": 0.044965,
+        "coverage80": 0.855462,
+        "width_kwh": 0.463432
+      },
+      "weighted": {
+        "pinball_kwh": 0.044726,
+        "coverage80": 0.852101,
+        "width_kwh": 0.462868
+      }
+    },
+    "weighted_minus_comparator": {
+      "weekly": {
+        "delta_kwh": -0.01357,
+        "ci95_kwh": [
+          -0.016569,
+          -0.010497
+        ],
+        "valid_replicates": 2000
+      },
+      "central": {
+        "delta_kwh": -0.005213,
+        "ci95_kwh": [
+          -0.00786,
+          -0.002553
+        ],
+        "valid_replicates": 2000
+      },
+      "uniform": {
+        "delta_kwh": -0.000239,
+        "ci95_kwh": [
+          -0.000473,
+          -1.5e-05
+        ],
+        "valid_replicates": 2000
+      }
+    }
+  },
+  "DE_KN_residential6_grid_import": {
+    "target_hours": 1464,
+    "observed_hours": 1418,
+    "forecast_hours": {
+      "weekly": 1358,
+      "central": 1464,
+      "uniform": 1464,
+      "weighted": 1464
+    },
+    "paired_hours": 1314,
+    "paired_days": 59,
+    "paired_fraction": 0.897541,
+    "paired_metrics": {
+      "weekly": {
+        "pinball_kwh": 0.058863,
+        "coverage80": 0.652207,
+        "width_kwh": 0.193927
+      },
+      "central": {
+        "pinball_kwh": 0.066505,
+        "coverage80": 0.583714,
+        "width_kwh": 0.193666
+      },
+      "uniform": {
+        "pinball_kwh": 0.046994,
+        "coverage80": 0.688737,
+        "width_kwh": 0.32776
+      },
+      "weighted": {
+        "pinball_kwh": 0.047559,
+        "coverage80": 0.678082,
+        "width_kwh": 0.289182
+      }
+    },
+    "weighted_minus_comparator": {
+      "weekly": {
+        "delta_kwh": -0.011304,
+        "ci95_kwh": [
+          -0.024572,
+          -0.001522
+        ],
+        "valid_replicates": 2000
+      },
+      "central": {
+        "delta_kwh": -0.018946,
+        "ci95_kwh": [
+          -0.033905,
+          -0.006478
+        ],
+        "valid_replicates": 2000
+      },
+      "uniform": {
+        "delta_kwh": 0.000566,
+        "ci95_kwh": [
+          -0.002934,
+          0.004521
+        ],
+        "valid_replicates": 2000
+      }
+    }
+  }
+}

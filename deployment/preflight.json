@@ -1,0 +1,23 @@
+{
+  "observed_utc": "2026-12-03T10:55:22.685108+00:00",
+  "endpoint": "wss://test.finney.opentensor.ai:443",
+  "python": "3.12.14",
+  "sdk_version": "11.3.8",
+  "chain": "Bittensor",
+  "genesis": "0x8f9cf856bf558a14440e75569c9e58594757048d7b3a84b5d25f6bd978263105",
+  "evm_chain_id": 945,
+  "finalized_hash": "0x67b0a71691d2655431ec1edbaa8a6318e0f7ab0026eccddda6e148eebaa1432d",
+  "finalized_height": 8579416,
+  "block_time_utc": "2026-12-03T10:54:48+00:00",
+  "spec_version": 498,
+  "subnet_creation_cost_rao": 1000000000,
+  "subnet_creation_cost_test_tao": "1",
+  "storage": {
+    "NetworkRegistrationStartBlock": 5490730,
+    "NetworkRateLimit": 720,
+    "TotalNetworks": 664,
+    "SubnetLimit": 1024,
+    "StartCallDelay": 0
+  },
+  "registration_start_gate_open": true
+}
