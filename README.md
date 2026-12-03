@@ -16,7 +16,7 @@ python3 -m unittest discover -s core -p 'test_*.py' -v
 
 The first command scores two simple forecasts on 744 measured hours at one warehouse. The weekly seasonal forecast reduced mean quantile loss from 2.127324 to 1.424128 kWh compared with calibrated persistence, yet its nominal 80% interval covered only 63.31% of hours. Better average forecasts did **not** imply better coverage. These figures compare baselines, not miners.
 
-The second command isolates the incentive mechanism on three synthetic rounds. Compare the original forecaster and its exact copy: together they receive one allocation, not two. Compare both against persistence: neither receives a positive reward for an hour when persistence has zero error. Similar-but-not-identical predictions and common ownership remain separate issues.
+The second command reproduces the **legacy** synthetic rounds used in the video. Exact copies share an allocation, but the legacy reward can favor misreported quantiles. Run `python3 core/check_fixed_slot.py` to reproduce that counterexample and verify the alternative [fixed-slot payment](core/FIXED_SLOT.md): conditional on a frozen roster and range, truthful quantiles maximize expected payment for a risk-neutral slot. The fixed-slot rule is an offline calculation, not a claim about Sybil resistance or a Bittensor emission allocation.
 
 | Inspect | What it answers |
 |---|---|
@@ -26,6 +26,7 @@ The second command isolates the incentive mechanism on three synthetic rounds. C
 | [Predeclared multi-site comparison](evaluation/README.md) | Did skill weighting help? In 10,439 paired hours it beat uniform averaging on seven of ten scorable sites, tied on one and lost on two. Only four site-wise intervals excluded zero; one of those sites had suspiciously repeated meter readings. |
 | [Evaluation design](EXPERIMENT.md) | When would competing miners add value over one strong model or a simple average? |
 | [Product proposal](PROPOSAL.md) | Who needs the feed, and which claims require further evidence? |
+| [Independent mock review](REVIEW.md) | What failed technical, scientific, commercial and presentation scrutiny, and what evidence would change the verdict? |
 
 ## Entry provenance
 
