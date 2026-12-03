@@ -21,3 +21,21 @@ The script checks the installed distribution version and the SDK’s `test` endp
 3. **Activation:** use `btcli query subnet-start-schedule -n test --netuid ASSIGNED_NETUID --json`. Once the finalized height reaches `earliest_start_block`, the owner operation is `btcli tx start-call -n test -w TEST_WALLET --netuid ASSIGNED_NETUID`. Verify finalized status after inclusion; the owner activation flag and root-controlled emission flag are distinct. See [schedule](https://www.bittensor.com/docs/query/subnet-start-schedule), [start-call](https://www.bittensor.com/docs/tx/start-call) and the [subnet owner guide](https://www.bittensor.com/docs/guides/subnets).
 
 Only the wallet-free preflight was run. No account was inspected, key created, transaction simulated or submitted, or mainnet RPC contacted.
+
+## Independently verify a deployed subnet
+
+The above record describes the initial preflight only. Use the following
+commands on the real receipt coordinates, not a sample NetUID:
+
+```sh
+python registration_gate.py OWNER_SS58
+python verify_registration.py REGISTRATION_HEIGHT REGISTRATION_INDEX OWNER_SS58
+python verify_registration.py ACTIVATION_HEIGHT ACTIVATION_INDEX OWNER_SS58 --activation
+python subnet_readiness.py NETUID OWNER_SS58
+```
+
+Registration and activation require different finalized events. The readiness
+snapshot confirms the activation marker, hotkeys and validator permissions;
+it cannot establish that a miner delivered a forecast or that the validator
+posted weights from its settlement. Those require separate signed round and
+chain evidence.
