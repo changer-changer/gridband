@@ -1,5 +1,9 @@
 # GridBand signed miner submissions
 
+For the separate **fixed-slot** signed HTTP round, see [the fixture and
+reproduction commands](FIXED_SLOT_HTTP.md). The instructions below exercise
+the original reward rule.
+
 **Verified locally:** separate miner and validator processes exchanged signed
 commit/reveal HTTP messages and signed receipts on `127.0.0.1`. The validator
 settled the existing [`Round`](../core/gridband.py). The sr25519 identities
